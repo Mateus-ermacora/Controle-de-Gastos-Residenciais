@@ -235,7 +235,7 @@ function App() {
                 return (
                   <tr key={transaction.id}>
                     <td>{transaction.description}</td>
-                    <td>{transaction.value.toFixed(2)}</td>
+                    <td>{new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(transaction.value)}</td>
                     <td>{transaction.type}</td>
                     <td>{person ? person.name : 'Pessoa removida'}</td>
                     <td>{new Date(transaction.createdAt).toLocaleString('pt-BR')}</td>

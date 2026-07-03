@@ -31,3 +31,6 @@ C:\Users\mateu\Desktop\PROJETO ESTAGIO T.I MAXIPROD\backend\obj\Debug\net8.0\ref
 C:\Users\mateu\Desktop\PROJETO ESTAGIO T.I MAXIPROD\backend\obj\Debug\net8.0\backend.pdb
 C:\Users\mateu\Desktop\PROJETO ESTAGIO T.I MAXIPROD\backend\obj\Debug\net8.0\backend.genruntimeconfig.cache
 C:\Users\mateu\Desktop\PROJETO ESTAGIO T.I MAXIPROD\backend\obj\Debug\net8.0\ref\backend.dll
+C:\Users\mateu\Desktop\PROJETO ESTAGIO T.I MAXIPROD\backend\bin\Debug\net8.0\people.json
+C:\Users\mateu\Desktop\PROJETO ESTAGIO T.I MAXIPROD\backend\bin\Debug\net8.0\transactions.json
+C:\Users\mateu\Desktop\PROJETO ESTAGIO T.I MAXIPROD\backend\obj\Debug\net8.0\backend.sourcelink.json

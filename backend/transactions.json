@@ -6,5 +6,13 @@
     "Value": 13,
     "Type": 0,
     "CreatedAt": "2026-07-03T18:52:14.9003785Z"
+  },
+  {
+    "Id": "e2e7ddc2-4860-4f0e-96c7-b540bc4b612c",
+    "PersonId": "0afcaa25-a275-4448-9c45-e119ef90c174",
+    "Description": "asd",
+    "Value": 5000,
+    "Type": 0,
+    "CreatedAt": "2026-07-03T19:37:54.1013871Z"
   }
 ]

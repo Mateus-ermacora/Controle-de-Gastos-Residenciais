@@ -38,12 +38,15 @@ label {
 }
 
 input,
-select {
+select,
+textarea {
   width: 100%;
   padding: 10px 12px;
   border: 1px solid #d1d5db;
   border-radius: 8px;
   outline: none;
+  box-sizing: border-box; /* include padding in width calculation to avoid overflow */
+  max-width: 100%; /* prevent input from exceeding its container */
 }
 
 button {
